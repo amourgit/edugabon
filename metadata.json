@@ -1,0 +1,6 @@
+{
+  "name": "EduGabon",
+  "description": "Application de gestion des cours à domicile au Gabon. Connectez les parents, enseignants et l'administration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
